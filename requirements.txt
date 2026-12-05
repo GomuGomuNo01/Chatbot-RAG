@@ -1,8 +1,8 @@
 # LLM & RAG
-langchain==1.4.10
-langchain-anthropic>=1.7.10
+langchain==1.5.2
+langchain-anthropic>=1.7.13
 langchain-community==0.4.2
-langchain-huggingface==1.2.3
+langchain-huggingface==1.3.0
 
 # Embeddings locaux
 sentence-transformers==6.2.0
