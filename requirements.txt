@@ -32,8 +32,8 @@ nltk>=3.10.4
 
 # Tests
 pytest==9.2.0
-pytest-asyncio==1.4.1.post1
-httpx==0.28.1
+pytest-asyncio==1.5.0
+httpx==0.29.0
 langchain-core
 langchain-text-splitters
 fastembed
