@@ -8,7 +8,7 @@ langchain-huggingface==1.3.0
 sentence-transformers==6.3.0
 
 # Vector store
-faiss-cpu==1.16.0
+faiss-cpu==1.16.1
 
 # Parsing de documents
 PyMuPDF==2.2
