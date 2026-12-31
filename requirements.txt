@@ -11,7 +11,7 @@ sentence-transformers==6.3.0
 faiss-cpu==1.16.1
 
 # Parsing de documents
-PyMuPDF==2.2
+PyMuPDF==2.3
 python-docx==1.2.0
 
 # Backend
